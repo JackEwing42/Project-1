@@ -23,7 +23,7 @@ Repository for Project 1 in CEG 3120
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Keypairs are necessary for providing security.<br>
 &nbsp;&nbsp;- EWING-vpc attached.<br>
 &nbsp;&nbsp;- EWING-Subnet attached.<br>
-&nbsp;- EWING-sg selected.<br>
+&nbsp;&nbsp;- EWING-sg selected.<br>
 - EWING-EIP associated with EWING-instance.<br>
 
 <img width="1883" height="517" alt="Screenshot 2025-10-02 162326" src="https://github.com/user-attachments/assets/c3c9f8e0-5251-418c-bb1c-17c23934e670" />
